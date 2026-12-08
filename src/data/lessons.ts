@@ -66,7 +66,7 @@ export const lessons: Lesson[] = [
     checks: ['連結結果は新しい文字列として返る', '元の文字列は同じ内容のまま残る'],
     note: '文字列は不変です。可変な配列の push と同じ感覚で更新を期待せず、戻り値を使います。',
     tags: ['pitfall', 'immutable', 'string'],
-    outcome: 'expected: label → Type\nactual:   Type\nexpected: appendLabel(label) → TypeScript',
+    outcome: 'expected: label → Type\nactual:   Type\nexpected: appendScript(label) → TypeScript',
   },
   {
     slug: 'array/push',
