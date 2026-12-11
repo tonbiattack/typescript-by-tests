@@ -25,6 +25,7 @@ const lessonCount = navigation.reduce((total, group) => total + group.items.leng
       <a href="https://github.com/tonbiattack/typescript-by-tests" target="_blank" rel="noreferrer" aria-label="TypeScript by TestsのGitHubリポジトリを新しいタブで開く"><span>TS</span><strong>TypeScript by Tests</strong><i aria-hidden="true">↗</i></a>
       <a href="https://github.com/tonbiattack/go-by-tests" target="_blank" rel="noreferrer" aria-label="Go by TestsのGitHubリポジトリを新しいタブで開く"><span>GO</span><strong>Go by Tests</strong><i aria-hidden="true">↗</i></a>
     </section>
+    <a class="portfolio-link" href="https://tonbiattack.github.io/" target="_blank" rel="noreferrer" aria-label="他のアプリを見る（新しいタブで開きます）">他のアプリを見る <i aria-hidden="true">↗</i></a>
     <nav>
       <a class:list={["root", { active: currentPath === "/" }]} href={withBase()}>Getting Started</a>
       {
@@ -323,5 +324,31 @@ const lessonCount = navigation.reduce((total, group) => total + group.items.leng
     aside.open {
       transform: translateX(0);
     }
+  }
+  .portfolio-link {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0.6rem 0.45rem 0;
+    padding: 0.42rem 0.2rem;
+    border-left: 2px solid transparent;
+    color: var(--dim);
+    font-family: var(--code);
+    font-size: 0.58rem;
+    letter-spacing: 0.06em;
+    transition:
+      color 160ms var(--ease),
+      background 160ms var(--ease),
+      border-color 160ms var(--ease);
+  }
+  .portfolio-link:hover {
+    border-left-color: var(--bright);
+    background: rgba(145,177,186,.08);
+    color: var(--paper);
+  }
+  .portfolio-link i {
+    color: var(--dim);
+    font-style: normal;
   }
 </style>
